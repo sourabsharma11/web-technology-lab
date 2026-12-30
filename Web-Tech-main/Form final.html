@@ -1,0 +1,283 @@
+ <DOCTYPE.html!>
+<html>
+<head>
+</head>
+<body>
+/* Students Details */
+
+
+    <!-- College and Student Name -->
+    <h1>Government College of Engineering and Technology, Jammu</h1>
+    <h2>Student Name: Sourab Sharma</h2>
+
+    <!-- Introduction -->
+    <h3>About Me</h3>
+    <p>
+        Hello! My name is Sourab Sharma. I am a student interested in
+        technology, cybersecurity, web development, and programming.
+        I enjoy learning new technical skills and working on practical
+        projects to improve my knowledge.
+    </p>
+    <h3>College Image</h3>
+    <img src="C:\Users\dell\Downloads\Sourab.jpeg" alt="College Image" width="400">
+
+    <!-- Hyperlinks -->
+    <h3>Useful Links</h3>
+    <a href="https://www.google.com" target="_blank">Google</a>
+    <br>
+    <a href="https://www.github.com/rudhrapandita" target="_blank">GitHub</a>
+
+    <!-- Educational Qualifications -->
+    <h3>Educational Qualifications</h3>
+    <ol>
+        <li>10th Class - Secondary School Education</li>
+        <li>12th Class - Higher Secondary Education</li>
+        <li>Bachelor of Technology - Computer Science / Engineering</li>
+    </ol>
+
+    <!-- Hobbies and Skills -->
+    <h3>Hobbies / Skills</h3>
+    <ul>
+        <li>Cybersecurity</li>
+        <li>Bug Bounty Hunting</li>
+        <li>Programming</li>
+        <li>Web Development</li>
+        <li>Learning New Technologies</li>
+    </ul>
+
+    <!-- Semester / Subject Marks -->
+    <h3>Semester / Subject Marks</h3>
+
+    <table border="1">
+        <tr>
+            <th>Subject</th>
+            <th>Marks Obtained</th>
+            <th>Total Marks</th>
+            <th>Grade</th>
+        </tr>
+
+        <tr>
+            <td>Programming in C++</td>
+            <td>85</td>
+            <td>100</td>
+            <td>A</td>
+        </tr>
+
+        <tr>
+            <td>Mathematics</td>
+            <td>82</td>
+            <td>100</td>
+            <td>A</td>
+        </tr>
+
+        <tr>
+            <td>Data Structures</td>
+            <td>88</td>
+            <td>100</td>
+            <td>A+</td>
+        </tr>
+
+        <tr>
+            <td>Computer Networks</td>
+            <td>80</td>
+            <td>100</td>
+            <td>A</td>
+        </tr>
+
+        <tr>
+            <td>Operating Systems</td>
+            <td>84</td>
+            <td>100</td>
+            <td>A</td>
+        </tr>
+    </table>
+
+/* Form */ 
+ <h3>Student Contact / Registration Form</h3>
+
+    <form action="Form 2.html" method="get">
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        <br><br>
+
+        <label for="mobile">Mobile Number:</label>
+        <input type="tel" id="mobile" name="mobile">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+        <br><br>
+
+        <label for="course">Course:</label>
+        <select id="course" name="course">
+            <option value="">-- Select Course --</option>
+            <option value="BTech CSE">B.Tech Computer Science</option>
+            <option value="BTech IT">B.Tech Information Technology</option>
+            <option value="BTech ECE">B.Tech Electronics and Communication</option>
+            <option value="BTech ME">B.Tech Mechanical Engineering</option>
+        </select>
+        <br><br>
+
+        <label>Hobbies:</label>
+        <input type="checkbox" id="coding" name="hobbies" value="Coding">
+        <label for="coding">Coding</label>
+
+        <input type="checkbox" id="reading" name="hobbies" value="Reading">
+        <label for="reading">Reading</label>
+
+        <input type="checkbox" id="sports" name="hobbies" value="Sports">
+        <label for="sports">Sports</label>
+
+        <input type="checkbox" id="music" name="hobbies" value="Music">
+        <label for="music">Music</label>
+        <br><br>
+
+        <label for="address">Address:</label>
+        <br>
+        <textarea id="address" name="address" rows="5" cols="40"></textarea>
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <br>
+
+    <hr>
+
+
+/* Time Table*/
+
+<h3>Weekly Class Timetable</h3>
+
+    <table border="1" cellspacing="0" cellpadding="6" width="100%" align="center">
+      <thead>
+        <tr align="center">
+          <th>Period</th>
+          <th>9:00-10:00</th>
+          <th>10:00-11:00</th>
+          <th>11:00-12:00</th>
+          <th>12:00-1:00</th>
+          <th>1:00-2:00</th>
+          <th>2:00-3:00</th>
+          <th>3:00-4:00</th>
+          <th>4:00-5:00</th>
+        </tr>
+      </thead>
+      <tbody>
+          <!-- MONDAY -->
+        <tr align="center">
+          <td><b>MONDAY</b></td>
+          <td>Digital System Design<br><b>(DS)</b></td>
+          <td>Web Technology<br><b>(YA)</b></td>
+          <td valign="top">
+            Entrepreneurshipand Business Strategies (T)<br><b>(VS)</b>
+            <hr>
+            Digital System Design (T)<br><b>(DS)</b>
+          </td>
+          <td>Object Oriented Programming using C++ & Java<br><b>(TUI)</b></td>
+          <th rowspan="5" valign="middle">
+            B<br>R<br>E<br>A<br>K 
+          </th>
+          <!-- <td></td> -->
+          <td>Mathematics-III<br><b>(HS)</b></td>
+          <td colspan="2" valign="top">
+            Digital System Design Lab – G2<br><b>(DS)</b>
+            <hr>
+            Career Counselling
+          </td>
+        </tr>
+
+        <!-- TUESDAY -->
+        <tr align="center">
+          <td><b>TUESDAY</b></td>
+          <td>Entrepreneurship and Business Strategies<br><b>(VS)</b></td>
+          <td>Web Technology<br><b>(YA)</b></td>
+          <td>Digital System Design<br><b>(DS)</b></td>
+          <td>Mathematics-III<br><b>(HS)</b></td>
+          <td colspan="4" valign="top">
+            Object Oriented Programming using C++ & Java Lab<br><b>(TUI/SK) – G1</b><br>
+            Central Computing Facility Lab
+            <hr>
+            Web Technology Lab<br><b>(YA/MP) – G2</b><br>
+            Computer Programing Lab
+          </td>
+        </tr>
+
+        <!-- WEDNESDAY -->
+        <tr align="center">
+          <td><b>WEDNESDAY</b></td>
+          <td valign="middle">MOOC</td>
+          <td>Object Oriented Programming using C++ & Java<br><b>(TUI)</b></td>
+          <td>Cyber Ethics & Laws<br><b>(ND)</b></td>
+          <td>Digital System Design<br><b>(DS)</b></td>
+          <td colspan="4" valign="top">
+            Object Oriented Programming using C++ & Java Lab<br><b>(TUI/SK) – G2</b><br>
+            Central Computing Facility Lab
+            <hr>
+            Web Technology Lab<br><b>(YA/MP) – G1</b><br>
+            Computer Programing Lab
+          </td>
+        </tr>
+
+        <!-- THURSDAY -->
+        <tr align="center">
+          <td><b>THURSDAY</b></td>
+          <td valign="top">
+            Mathematics-III (T) <b>(HS)</b>
+            <hr>
+            Entrepreneurshipand Business Strategies (T)<br><b>(VS)</b>
+          </td>
+          <td>Cyber Ethics & Laws<br><b>(ND)</b></td>
+          <td>Web Technology<br><b>(YA)</b></td>
+          <td>Object Oriented Programming using C++ & Java<br><b>(TUI)</b></td>
+          <td colspan="2">Entrepreneurship and Business Strategies<br><b>(VS)</b></td>
+          <td colspan="2" valign="top">
+            Digital System Design Lab – G1<br><b>(DS)</b>
+            <hr>
+            Career Counselling
+          </td>
+        </tr>
+
+        <!-- FRIDAY -->
+        <tr align="center">
+          <td><b>FRIDAY</b></td>
+          <td valign="top">
+            Object Oriented Programming using C++ & Java (T)<br><b>(TUI)</b>
+            <hr>
+            Web Technology (T)<br><b>(YA)</b>
+          </td>
+          <td>Mathematics-III<br><b>(HS)</b></td>
+          <td>E-ship & Business Strategies<br><b>(VS)</b></td>
+          <td valign="top">
+            Web Technology (T)<br><b>(YA)</b>
+            <hr>
+            Mathematics-III (T)<br><b>(HS)</b>
+          </td>
+          <td colspan="2" valign="top">
+            Digital System Design (T)<br><b>(DS)</b>
+            <hr>
+            Object Oriented Programming using C++ & Java (T) <b>(TUI)</b>
+          </td>
+          <td>Departmental Activities</td>
+          <td>Library</td>
+        </tr>
+</body>
+</html>
